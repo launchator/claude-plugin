@@ -1,0 +1,26 @@
+{
+  "name": "launchator",
+  "displayName": "Launchator",
+  "version": "1.0.0",
+  "description": "Launch your product on launchator.com from your coding agent: draft the listing, add the backlink to your footer, verify it and publish. Also searches Launchator's directory and runs a free AI-ready check of your site.",
+  "author": {
+    "name": "Launchator",
+    "email": "contact@launchator.com",
+    "url": "https://launchator.com"
+  },
+  "homepage": "https://launchator.com/agents",
+  "license": "MIT",
+  "keywords": ["launch", "directory", "product-launch", "backlinks", "mcp", "seo", "geo", "startup"],
+  "documentationUrl": "https://launchator.com/agents",
+  "supportUrl": "https://launchator.com/agents",
+  "privacyPolicyUrl": "https://launchator.com/privacy",
+  "termsOfServiceUrl": "https://launchator.com/terms",
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "Launchator access token (optional)",
+      "description": "Only needed to launch your own product. Create one at https://launchator.com/agents. Searching the directory works without it.",
+      "sensitive": true
+    }
+  }
+}

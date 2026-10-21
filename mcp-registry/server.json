@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.launchator/launchator",
+  "title": "Launchator",
+  "description": "Search a launch directory of new products, and submit and publish your own listing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://launchator.com/agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://launchator.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. \"Bearer <token>\" with a token from https://launchator.com/agents, needed only to submit and manage your own listing. Searching works without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

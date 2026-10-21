@@ -1,0 +1,18 @@
+{
+  "name": "launchator",
+  "owner": {
+    "name": "Launchator",
+    "email": "contact@launchator.com",
+    "url": "https://launchator.com"
+  },
+  "metadata": {
+    "description": "Launch your product on Launchator from Claude Code, and search Launchator's directory of new SaaS, AI and indie products."
+  },
+  "plugins": [
+    {
+      "name": "launchator",
+      "source": "./plugins/launchator",
+      "description": "Submit, edit, verify and publish your product on launchator.com, check how AI-ready your site is, and search the directory."
+    }
+  ]
+}
