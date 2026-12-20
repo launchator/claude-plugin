@@ -1,4 +1,6 @@
 # Launchator for Claude Code
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-launchator-claude-plugin-1d12be01/badge.svg)](https://www.tensorblock.co/mcp/servers/github-launchator-claude-plugin-1d12be01)
+
 
 Launch your product on [Launchator](https://launchator.com) from your coding agent, and search Launchator's directory of new SaaS, AI and indie products, MCP servers, Claude skills and AI agents.
 
